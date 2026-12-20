@@ -1,0 +1,14 @@
+JSP-000036 / Rational elliptic curves and weight-two eigenforms
+Xiru An (@dawncx0825), with OpenAI Codex assistance.
+
+The upstream modularity proof is by OpenAI in openai/math at
+25d68c071b4859f800ddbe07a3d51f37830104d2. Its Apache 2.0 license is
+reproduced in licenses/OpenAI-Apache-2.0.txt. The build stages an unmodified
+subset of its source. No OpenAI proof files are distributed in this repository.
+The comparison of local models draws on related arguments in RankCircuits,
+identified in lean/Local.lean. See README.md for the prior private atlas_coeff
+lemma and for the scope of the downstream work.
+
+Mathlib and Lean retain their own copyright and license terms.
+The classical theorem is due to Breuil, Conrad, Diamond and Taylor,
+building on work of Wiles and Taylor-Wiles.

@@ -1,0 +1,53 @@
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking Bridge
+'JSP036.of_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Euler
+'JSP036.eulerProduct_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.card_res' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.LFunction_eq_finprod' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Local
+'JSP036.localPolynomial_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.local_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Recurrence
+'JSP036.coeff_inv_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.localPowerSeries_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LBridge
+'JSP036.LFunction_eq_coeff_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.target_iff_ltarget_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.coeff_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Comparison
+'JSP036.LFunction_eq_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.target_iff_ltarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Analytic
+'JSP036.primeOperator_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Statement
+'JSP036.analytic_of_hecke' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Transfer
+'JSP036.match_pp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.transfer_hecke' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.summable_of_modularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking JSP036
+OAI.NumberTheory.RankCircuits.LT.modularity : OAI.NumberTheory.RankCircuits.XL.Modularity
+def OAI.NumberTheory.RankCircuits.XL.Modularity : Prop :=
+∀ (E : WeierstrassCurve ℚ),
+  E.IsElliptic →
+    ∃ A, A.Strong ∧ ∀ (q : Nat.Primes), WeierstrassCurve.localPolynomial ℤ_[↑q] (E.baseChange ℚ_[↑q]) = A.poly q
+'OAI.NumberTheory.RankCircuits.LT.modularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.from_openai' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.all_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.hecke' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+JSP036.modularity (E : WeierstrassCurve ℚ) (hE : E.IsElliptic) :
+  ∃ N,
+    0 < N ∧
+      ∃ f,
+        (PowerSeries.coeff 1) (qExpansion 1 ⇑f) = 1 ∧
+          (∀ (n : ℕ), (PowerSeries.coeff n) (qExpansion 1 ⇑f) = ↑(E.LFunction n)) ∧
+            (∀ (p : Nat.Primes), primeOperator N p ⇑f = (PowerSeries.coeff ↑p) (qExpansion 1 ⇑f) • ⇑f) ∧
+              ∀ (s : ℂ),
+                3 / 2 < s.re → HasSum (LSeries.term (fun n => (PowerSeries.coeff n) (qExpansion 1 ⇑f)) s) (E.LSeries s)
+'JSP036.modularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+All axiom checks passed

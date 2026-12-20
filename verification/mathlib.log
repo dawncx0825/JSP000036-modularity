@@ -1,0 +1,36 @@
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Checking Bridge
+'JSP036.of_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Euler
+'JSP036.eulerProduct_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.card_res' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.LFunction_eq_finprod' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Local
+'JSP036.localPolynomial_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.local_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Recurrence
+'JSP036.coeff_inv_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.localPowerSeries_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking LBridge
+'JSP036.LFunction_eq_coeff_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.target_iff_ltarget_of_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.coeff_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Comparison
+'JSP036.LFunction_eq_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.target_iff_ltarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP036.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Analytic
+'JSP036.primeOperator_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Statement
+'JSP036.analytic_of_hecke' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying the eight Mathlib-only modules
+replaying Statement
+replaying Analytic
+replaying Comparison
+replaying LBridge
+replaying Recurrence
+replaying Local
+replaying Euler
+replaying Bridge
+Replay passed

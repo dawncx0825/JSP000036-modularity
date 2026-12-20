@@ -1,0 +1,17 @@
+name = "JSP036"
+version = "1.0.0"
+defaultTargets = ["JSP036"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+
+[[lean_lib]]
+name = "OAI"
+srcDir = ".lake/oai-src"
+leanOptions = {autoImplicit = false}
+
+[[lean_lib]]
+name = "JSP036"
+roots = ["Bridge", "Local", "Euler", "Recurrence", "LBridge", "Comparison", "Analytic", "Statement", "Transfer", "JSP036"]
